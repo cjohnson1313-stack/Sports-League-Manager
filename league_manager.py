@@ -30,8 +30,8 @@ POINTS_FOR_WIN = 3
 POINTS_FOR_DRAW = 1
 GOAL_LOG_FILE = "goal_log.csv"
 # used in Colab when goal_log.csv has not been uploaded
-GOAL_LOG_URL = ("https://raw.githubusercontent.com/rxg1327/"
-                "sports-league-manager/main/goal_log.csv")
+GOAL_LOG_URL = ("https://raw.githubusercontent.com/cjohnson1313-stack/"
+                "Sports-League-Manager/main/goal_log.csv")
 
 
 class LeagueError(Exception):
